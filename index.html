@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Почему курить вредно</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #e74c3c;
+            --bg: #f9f9f9;
+            --card-bg: #ffffff;
+            --text: #333;
+            --muted: #7f8c8d;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), #34495e);
+            color: #fff;
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            width: 90%;
+            padding: 0 1rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid var(--accent);
+            display: inline-block;
+            padding-bottom: 0.3rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        .fact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .fact-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border-left: 5px solid var(--accent);
+        }
+
+        .fact-card h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 30px;
+            margin-bottom: 1rem;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 8px;
+            width: 12px;
+            height: 12px;
+            background: var(--accent);
+            border-radius: 50%;
+        }
+
+        .support-section {
+            background: #eef2f5;
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .support-section h2 {
+            border: none;
+            margin-bottom: 1rem;
+        }
+
+        button.cta-btn {
+            background: var(--accent);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1.1rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        button.cta-btn:hover {
+            background: #c0392b;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Почему курить вредно</h1>
+        <p class="subtitle">Факты, последствия и поддержка, если ты хочешь бросить</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Что попадает в организм</h2>
+            <p>При каждой затяжке в лёгкие и кровь попадают десятки опасных веществ. Самые известные:</p>
+            <div class="fact-grid">
+                <div class="fact-card">
+                    <h3>Никотин</h3>
+                    <p>Вызывает сильную зависимость, повышает давление и учащает пульс, перегружая сердце.</p>
+                </div>
+                <div class="fact-card">
+                    <h3>Смолы</h3>
+                    <p>Оседают в лёгких, повреждают дыхательные пути и повышают риск рака.</p>
+                </div>
+                <div class="fact-card">
+                    <h3>Угарный газ</h3>
+                    <p>Замещает кислород в крови, из-за чего органы получают меньше питания.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Как курение влияет со временем</h2>
+            <p>Эффект накапливается, и даже небольшие дозы со временем приводят к серьёзным изменениям:</p>
+            <div class="timeline-item">
+                <strong>Через несколько недель:</strong> снижается выносливость, появляется одышка при нагрузке.
+            </div>
+            <div class="timeline-item">
+                <strong>Через месяцы и годы:</strong> растёт риск хронических болезней лёгких и сердца.
+            </div>
+            <div class="timeline-item">
+                <strong>В долгосрочной перспективе:</strong> увеличивается вероятность онкологии и ранней смерти.
+            </div>
+            <p style="margin-top:1rem;">При этом организм способен восстанавливаться после отказа — и чем раньше бросить, тем больше пользы.</p>
+        </section>
+
+        <section class="support-section">
+            <h2>Если хочешь бросить — ты не один</h2>
+            <p>Отказ от курения — это сложно, но реально. Вот куда можно обратиться за поддержкой:</p>
+            <ul style="list-style: none; padding: 0; margin: 1.5rem 0;">
+                <li style="margin-bottom:0.5rem;">☎️ Горячая линия по отказу от табака (бесплатно, анонимно)</li>
+                <li style="margin-bottom:0.5rem;">🩺 Консультация врача: терапевт или специалист по зависимостям</li>
+                <li>📱 Приложения и чаты поддержки: помогают отслеживать прогресс и справляться с тягой</li>
+            </ul>
+            <button class="cta-btn" onclick="alert('Хорошая цель! Найди горячую линию в своём регионе или запишись к терапевту — первый шаг самый важный.')">
+                Я хочу попробовать бросить
+            </button>
+        </section>
+    </main>
+
+    <footer>
+        Информация носит ознакомительный характер и не является медицинской консультацией. Для индивидуальных рекомендаций обратитесь к врачу.
+                                                                Создовал сайт Гусельников Матвей Николаевич
+    </footer>
+</body>
+</html>
